@@ -1,14 +1,14 @@
 Project Outputs Generation Report
 ---------------------------------
-Start Output Generation At 9:31:13 AM On 6/9/2025
+Start Output Generation At 1:07:12 PM On 6/9/2025
 
 Output: Bill of Materials
 Type  : BOM
 From  : BOM Document [USB_Switch.BomDoc]
-   Generated File[Bill of Materials-USB_Switch.xlsx]
+   Generated File[Bill of Materials-USB_Switch_V1.1.xlsx]
 
 
 Files Generated   : 1
 Documents Printed : 0
 
-Finished Output Generation At 9:31:26 AM On 6/9/2025
+Finished Output Generation At 1:07:22 PM On 6/9/2025

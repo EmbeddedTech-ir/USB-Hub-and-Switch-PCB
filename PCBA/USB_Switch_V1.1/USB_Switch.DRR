@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: USB_Switch.PcbDoc   6/9/2025  1:04:27 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : USB_Switch-RoundHoles.TXT
+ASCII SlotHoles File : USB_Switch-SlotHoles.TXT
+EIA File   : USB_Switch.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             189       PTH        33.74inch (856.88mm)
+T2      24mil (0.599mm)                                           Slot              8         PTH        6.58inch (167.08mm)
+T3      28mil (0.701mm)                                           Round             1         PTH        0.00inch (0.00mm)
+T4      39mil (1.001mm)                                           Round             16        PTH        2.53inch (64.27mm)
+T5      47mil (1.199mm)                                           Slot              8         PTH        5.95inch (151.14mm)
+T6      126mil (3.2mm)                                            Round             4         PTH        5.62inch (142.70mm)
+T7      28mil (0.701mm)                                           Round             4         NPTH       2.27inch (57.74mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              230
+
+Total Processing Time (hh:mm:ss) : 00:00:00
