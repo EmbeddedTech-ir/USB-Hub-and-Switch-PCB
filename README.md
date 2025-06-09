@@ -14,7 +14,6 @@ features
 - power supply seperatly from each typeC connectors
 
 
-
 ### Image
 Top:
 
