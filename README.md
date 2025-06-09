@@ -1,10 +1,6 @@
 ## Board USB_Switch V1.0
 
 ### Ordering Details 
-- 1.2mm thickness
-- Blue 
-- Gold finish 1um 
-- 6pcs / set
 
 ### Info
 
@@ -17,10 +13,10 @@ features
 ### Image
 Top:
 
-![EB EC200 Board](Image/USB_Switch_T_V1.0.JPG)
+![EB EC200 Board](Image/USB_Switch_T_V1.1.JPG)
 
 Bottom:
 
-![EB EC200 Board](Image/USB_Switch_B_V1.0.JPG)
+![EB EC200 Board](Image/USB_Switch_B_V1.1.JPG)
 
 
