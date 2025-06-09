@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\Projects\EmbeddedTech\USB_Switch\PCB\USB_Switch.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=usb_switch-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=usb_switch-slotholes.txt|DrillLayers=gtl,gbl
