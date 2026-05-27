@@ -130,218 +130,238 @@ DocumentPath=..\PCBA\Gerber\Bill of Materials-USB_Switch.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch-RoundHoles.TXT
+DocumentPath=.\PCBA\Pick Place\Generates pick and place files.csv
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=..\PCBA\_Gerber\USB_Switch-RoundHoles.TXT
+DocumentPath=..\PCBA\PNP\Generates pick and place files.csv
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=..\PCBA\_NC Drill\USB_Switch-RoundHoles.TXT
+DocumentPath=..\PCBA\PNP\Pick Place\Generates pick and place files.csv
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch-SlotHoles.TXT
+DocumentPath=Project Outputs for USB_Switch\Pick Place for USB_Switch.csv
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=..\PCBA\_Gerber\USB_Switch-SlotHoles.TXT
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=..\PCBA\_NC Drill\USB_Switch-SlotHoles.TXT
+DocumentPath=..\PCBA\_Gerber\USB_Switch-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.DRL
+DocumentPath=..\PCBA\_NC Drill\USB_Switch-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=..\PCBA\_Gerber\USB_Switch.DRL
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=..\PCBA\_NC Drill\USB_Switch.DRL
+DocumentPath=..\PCBA\_Gerber\USB_Switch-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.DRR
+DocumentPath=..\PCBA\_NC Drill\USB_Switch-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=..\PCBA\_Gerber\USB_Switch.DRR
+DocumentPath=..\PCBA\PNP\USB_Switch.csv
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=..\PCBA\_NC Drill\USB_Switch.DRR
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.DRL
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.EXTREP
+DocumentPath=..\PCBA\_Gerber\USB_Switch.DRL
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=..\PCBA\_Gerber\USB_Switch.EXTREP
+DocumentPath=..\PCBA\_NC Drill\USB_Switch.DRL
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.LDP
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=..\PCBA\_Gerber\USB_Switch.LDP
+DocumentPath=..\PCBA\_Gerber\USB_Switch.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=..\PCBA\_NC Drill\USB_Switch.LDP
+DocumentPath=..\PCBA\_NC Drill\USB_Switch.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.REP
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=..\PCBA\_Gerber\USB_Switch.REP
+DocumentPath=..\PCBA\_Gerber\USB_Switch.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for USB_Switch\USB_Switch.xlsx
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Copper_Signal_Bot.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Copper_Signal_Bot.gbr
+DocumentPath=..\PCBA\_NC Drill\USB_Switch.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Copper_Signal_Top.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch.REP
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Copper_Signal_Top.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch.REP
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Drawing_1.gbr
+DocumentPath=Project Outputs for USB_Switch\USB_Switch.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Drawing_1.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Copper_Signal_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument30]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Drillmap_1.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Copper_Signal_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument31]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Drillmap_1.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Copper_Signal_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument32]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Keep-out.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Copper_Signal_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument33]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Keep-out.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Drawing_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument34]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Legend_Bot.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Drawing_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument35]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Legend_Bot.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Drillmap_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument36]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Legend_Top.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Drillmap_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument37]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Legend_Top.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Keep-out.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument38]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_1.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Keep-out.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument39]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_1.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Legend_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument40]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_13.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Legend_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument41]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_13.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Legend_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument42]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_15.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Legend_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument43]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_15.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument44]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Pads_Bot.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_1.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument45]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Pads_Bot.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_13.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument46]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Pads_Top.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_13.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument47]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Pads_Top.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Mechanical_15.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument48]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Paste_Bot.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Mechanical_15.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument49]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Paste_Bot.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Pads_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument50]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Paste_Top.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Pads_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument51]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Paste_Top.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Pads_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument52]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Profile.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Pads_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument53]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Profile.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Paste_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument54]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Soldermask_Bot.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Paste_Bot.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument55]
-DocumentPath=..\PCBA\_Gerber\USB_Switch_Soldermask_Bot.gbr
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Paste_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument56]
-DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Soldermask_Top.gbr
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Paste_Top.gbr
 DItemRevisionGUID=
 
 [GeneratedDocument57]
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Profile.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument58]
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Profile.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument59]
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Soldermask_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument60]
+DocumentPath=..\PCBA\_Gerber\USB_Switch_Soldermask_Bot.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument61]
+DocumentPath=Project Outputs for USB_Switch\Gerber\USB_Switch_Soldermask_Top.gbr
+DItemRevisionGUID=
+
+[GeneratedDocument62]
 DocumentPath=..\PCBA\_Gerber\USB_Switch_Soldermask_Top.gbr
 DItemRevisionGUID=
 
@@ -595,27 +615,31 @@ Name=Assembly Outputs
 Description=
 TargetPrinter=Microsoft Print to PDF
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
-OutputType1=Assembly
-OutputName1=Assembly Drawings
+OutputType1=Test Points For Assembly
+OutputName1=Test Point Report
 OutputDocumentPath1=
 OutputVariantName1=[No Variations]
 OutputDefault1=0
-PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
-OutputType2=Pick Place
-OutputName2=Generates pick and place files
+OutputType2=Wire Bonding Table
+OutputName2=Wire Bonding Table Report
 OutputDocumentPath2=
 OutputVariantName2=[No Variations]
 OutputDefault2=0
-OutputType3=Test Points For Assembly
-OutputName3=Test Point Report
+OutputType3=Assembly
+OutputName3=Assembly Drawings
 OutputDocumentPath3=
 OutputVariantName3=[No Variations]
 OutputDefault3=0
-OutputType4=Wire Bonding Table
-OutputName4=Wire Bonding Table Report
+PageOptions3=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+OutputType4=Pick Place
+OutputName4=Generates pick and place files
 OutputDocumentPath4=
 OutputVariantName4=[No Variations]
 OutputDefault4=0
+Configuration4_Name1=ForceUpdateSettings
+Configuration4_Item1=False
+Configuration4_Name2=OutputConfigurationParameter1
+Configuration4_Item2=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|DifferentFootprints=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:True,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:DESC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17,Type:0|Column#18=Name:MANF_P#2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21,Type:0|Column#19=Name:PARAM,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22,Type:0|Column#20=Name:ASSEMBLY,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16,Type:0|Column#21=Name:PARAM2,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23,Type:0|Column#22=Name:MANF_P#,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20,Type:0|Column#23=Name:DIST#,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18,Type:0|Column#24=Name:MANF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19,Type:0|Column#25=Name:PRICE,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24,Type:0|Column#26=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25,Type:0|DocumentPath=D:\Projects\EmbeddedTech\USB_Switch\PCB\USB_Switch.PcbDoc
 
 [OutputGroup5]
 Name=Fabrication Outputs
@@ -883,36 +907,6 @@ OutputName12=Web Review Data
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
-OutputType13=Ansoft Neutral
-OutputName13=Ansoft Neutral (AutoPCB)
-OutputDocumentPath13=
-OutputVariantName13=
-OutputDefault13=0
-OutputType14=HyperLynx
-OutputName14=HyperLynx (AutoPCB)
-OutputDocumentPath14=
-OutputVariantName14=
-OutputDefault14=0
-OutputType15=MathWorks
-OutputName15=MathWorks (AutoPCB)
-OutputDocumentPath15=
-OutputVariantName15=
-OutputDefault15=0
-OutputType16=Orcad v7 Capture Design
-OutputName16=Orcad v7 Capture Design (AutoSCH)
-OutputDocumentPath16=
-OutputVariantName16=
-OutputDefault16=0
-OutputType17=P-CAD ASCII
-OutputName17=P-CAD ASCII (AutoPCB)
-OutputDocumentPath17=
-OutputVariantName17=
-OutputDefault17=0
-OutputType18=P-CAD V16 Schematic Design
-OutputName18=P-CAD V16 Schematic Design (AutoSCH)
-OutputDocumentPath18=
-OutputVariantName18=
-OutputDefault18=0
 
 [OutputGroup10]
 Name=PostProcess Outputs

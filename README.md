@@ -5,7 +5,7 @@
 ### Info
 
 features
-- hub wiith 4 ports 
+- hub with 4 ports 
 - transfer speed USB2.0 up to 7MB
 - power supply seperatly from each typeC connectors
 
@@ -13,10 +13,10 @@ features
 ### Image
 Top:
 
-![EB EC200 Board](Image/USB_Switch_T_V1.1.JPG)
+![USB_Switch](Image/USB_Switch_T_V1.2.JPG)
 
 Bottom:
 
-![EB EC200 Board](Image/USB_Switch_B_V1.1.JPG)
+![USB_Switch](Image/USB_Switch_B_V1.2.JPG)
 
 

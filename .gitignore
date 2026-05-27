@@ -4,3 +4,5 @@ PCB/USB_Switch.PrjPcbStructure
 PCB/__Previews/*
 PCB/EmbeddedTech_Temp.OutJob
 PCB/Project Logs for USB_Switch/*
+PCBA/*
+*.OutJob
