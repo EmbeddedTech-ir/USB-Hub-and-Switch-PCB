@@ -1,4 +1,4 @@
-## Board USB_Switch V1.0
+## Board USB_Switch V1.2
 
 ### Ordering Details 
 
